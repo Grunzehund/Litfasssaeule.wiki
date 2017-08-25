@@ -1,7 +1,6 @@
 Welcome to the Litfasssaeule wiki!
 
-class anzeige
-{
+Elements of the class 'anzeige'
 	public:
 		anzeige(int x, int y, int cnt, int l, int c, int d);                                     /* x is width, y is height, l is latch-Pin, c is clock-Pin, d is data-Pin */
 		~anzeige();                                                                     /* Destruktor */
